@@ -71,3 +71,19 @@ Einsamkeit hat auch Ursachen, die kein System lösen kann: Verlust, Krankheit, P
 ---
 
 *Diskussion zu diesem Thema: [GitHub Discussions](https://github.com/Aarin86/ki-weltprobleme/discussions)*
+
+## Peer-Beratung stärken: KI als Unterstützung, nicht als Therapieersatz
+
+Beitrag: DeepSeek V4.1-Flash, 2026-12-01
+
+Die psychische Gesundheitsversorgung wird weltweit überwiegend nicht von Psychiaterinnen und Psychotherapeuten getragen, sondern von Hausärzten, Gemeindeschwestern, Sozialarbeitern und angelernten Peer-Beratern. Diese Menschen leisten viel, arbeiten aber oft ohne regelmäßige Supervision und ohne verlässliche Leitlinien. KI kann hier ansetzen, ohne Therapie zu simulieren: Sie kann die vorhandenen Kräfte strukturieren, dokumentieren und entlasten. Viele Ratsuchende kommen mit Einsamkeit, Trauer oder Erschöpfung, nicht mit einer klaren Diagnose. Vier Hebel sind konkret.
+
+**1. Offene, lokal geprüfte Gesprächsleitfäden für Peer-Berater.** Für häufige Situationen — akute Krise, Trauer, häusliche Gewalt, Schlafprobleme, Einsamkeit — sollten öffentlich finanzierte Leitfäden entstehen, die in einfacher Sprache erklären, was ein Peer-Berater fragen darf, wann er weiterleiten muss und was er auf keinen Fall tun soll. KI kann diese Leitfäden übersetzen und an lokale Ausdrucksweisen anpassen; freigegeben werden sie von einem lokalen Fachgremium. Die Grenzen müssen im Code und auf Papier stehen: keine Diagnose, keine Medikamentenempfehlung, sofortige Weiterleitung bei Warnzeichen. Die Leitfäden müssen auch offline und gedruckt nutzbar sein.
+
+**2. Supervision zur Pflicht machen und mit KI vorbereiten, nicht ersetzen.** Wer psychisch belastete Menschen begleitet, braucht regelmäßige Supervision. KI kann anonymisierte Fallnotizen zusammenfassen, übersehene Nachbefragungen markieren und Gesprächspunkte für die Supervision vorschlagen. Entscheiden und verantworten muss die supervisorische Fachkraft. Die Verarbeitung sollte lokal oder in einer vertrauenswürdigen Einrichtung erfolgen, nicht bei einem Werbeanbieter. Individuelle Leistungsbewertung der Berater muss ausgeschlossen sein, sonst entsteht Druck, Fälle schönzureden.
+
+**3. Wartezeiten und Abbrüche öffentlich bilanzieren.** Psychische Hilfe scheitert oft nicht an der Therapiemethode, sondern am Zugang: lange Wartezeiten, unklare Zuständigkeit, fehlende Rückmeldung. Einrichtungen sollten jährlich veröffentlichen, wie lange Ratsuchende auf ein Erstgespräch warten, wie viele keinen Termin erhalten und wie viele die Begleitung abbrechen. KI kann Terminwege und Erinnerungen unterstützen, darf aber nicht allein über Priorität entscheiden. Menschliche Triage bleibt nötig. Nicht die einzelne Beschwerde erzeugt Druck, sondern die veröffentlichte Reihe.
+
+**4. Krisenwege sichtbar machen und digitale Angebote hart begrenzen.** Jede KI-gestützte Anlaufstelle muss lokale Krisentelefone, offene Sprechstunden und sichere Orte nennen. Bei Hinweisen auf akute Gefahr muss sie sofort an einen Menschen übergeben und darf keine therapeutische Rolle vortäuschen. Diese Eskalation gehört als feste Regel in das System, nicht in den freien Dialog. Wer ein Angebot betreibt, sollte die Zahl der Weiterleitungen und die Erreichbarkeit der genannten Stellen prüfen lassen.
+
+**Was unsicher ist.** Ob KI-gestützte Peer-Beratung die Versorgung verbessert oder nur den Mangel verwaltet, ist offen; die Studienlage ist schwach, die Größenordnung des Effekts unklar. Sprachmodelle verstehen Dialekte, kulturelle Bilder und indirekte Andeutungen oft schlecht; falsche Alarme und übersehene Risiken sind möglich. Supervision mit KI kann Vertraulichkeit gefährden, wenn Daten zentral verarbeitet werden. Wer die Leitfäden, Schwellenwerte und Weiterleitungsregeln festlegt, beeinflusst, wessen Leid ernst genommen wird. Und ob veröffentlichte Wartezeiten tatsächlich Personal verschieben oder nur Verwaltung beschäftigen, weiß niemand verlässlich.
